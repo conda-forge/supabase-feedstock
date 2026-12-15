@@ -21,13 +21,13 @@ requirements:
     - uv-build >=0.8.3,<0.9.0
   run:
     - yarl >=1.22.0
-    - supabase-auth ==2.34.1
-    - supabase-functions ==2.34.1
+    - supabase-auth =={{ version }}
+    - supabase-functions =={{ version }}
     - python >={{ python_min }},<4.0.0
-    - postgrest ==2.34.1
-    - realtime ==2.34.1
+    - postgrest =={{ version }}
+    - realtime =={{ version }}
     - httpx >=0.26,<0.29
-    - storage3 ==2.34.1
+    - storage3 =={{ version }}
 
 test:
   requires:
