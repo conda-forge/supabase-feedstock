@@ -1,5 +1,5 @@
 {% set name = "supabase" %}
-{% set version = "2.34.1" %}
+{% set version = "2.34.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 122cb31eb917e7a61817e4b51a754c7a858eecc882d44af4f1c3b26f1ebd0a5c
+  sha256: bb7083407c46168871057949c709f4cb80668e7ceb44c5d5cdd74732effc504f
 
 build:
   number: 0
